@@ -55859,7 +55859,7 @@ function resize() {
 addEventListener("resize", resize); resize();
 async function load() {
   loadMsg("解碼模型…");
-  const PARTS = ["m0.bin", "m1.bin"], TOT = 149566604;          // 模型拆兩段下載再接起來
+  const PARTS = ["m0.bin", "m1.bin"], TOT = 152986604;          // 模型拆兩段下載再接起來
   const u8 = new Uint8Array(TOT); let off = 0;
   for (const u of PARTS) {
     const rd = (await fetch(u)).body.getReader();
