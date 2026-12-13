@@ -19,17 +19,17 @@ small{color:var(--ink2)}
 #msg{display:none;margin:10px 0;padding:10px 12px;border-radius:8px;background:#fff3cd;color:#5c4400}
 </style></head><body><main>
 <h1>台南廠 1 萬噸磷酸鐵鋰製程導覽</h1>
-<p>片長 8 分 50 秒｜720p 串流</p>
-<video id="v" controls playsinline preload="metadata" poster="hls/c7fb9f94aa/poster.jpg"></video>
+<p>片長 8 分 48 秒｜720p 串流</p>
+<video id="v" controls playsinline preload="metadata" poster="hls/37d41072ed/poster.jpg"></video>
 <nav><a href="tour/">互動網頁（可自己點各站）</a></nav>
 <div id="msg">這個瀏覽器播不了串流影片，請改用 Chrome 或 Safari 開啟。</div>
-<nav id="ch"><a href="#" data-t="0">開場</a><a href="#" data-t="35.4">反應</a><a href="#" data-t="85.43">分散</a><a href="#" data-t="145.46">乾燥</a><a href="#" data-t="211.06">燒結</a><a href="#" data-t="275.73">過篩</a><a href="#" data-t="307.76">粉碎</a><a href="#" data-t="345.79">混料</a><a href="#" data-t="381.82">電磁選</a><a href="#" data-t="419.85">包裝</a><a href="#" data-t="457.88">廠務</a></nav>
+<nav id="ch"><a href="#" data-t="0">開場</a><a href="#" data-t="37.1">反應</a><a href="#" data-t="81.73">分散</a><a href="#" data-t="138.65">乾燥</a><a href="#" data-t="202.84">燒結</a><a href="#" data-t="268.38">過篩</a><a href="#" data-t="291.15">粉碎</a><a href="#" data-t="323.71">混料</a><a href="#" data-t="350.7">電磁選</a><a href="#" data-t="382.25">包裝</a><a href="#" data-t="417.73">成品倉庫</a><a href="#" data-t="462.26">廠務</a></nav>
 
 </main>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js"></script>
 <script>
 (function () {
-  var v = document.getElementById("v"), src = "hls/c7fb9f94aa/index.m3u8";
+  var v = document.getElementById("v"), src = "hls/37d41072ed/index.m3u8";
   var nativeHls = v.canPlayType("application/vnd.apple.mpegurl");
   function fail() { document.getElementById("msg").style.display = "block"; }
   if (nativeHls && /iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) { v.src = src; return; }
